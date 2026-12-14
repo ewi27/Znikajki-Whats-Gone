@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="pumpkin-c1"><path d="M58 66 C98 66 98 176 58 176 C18 176 18 66 58 66 Z"/></clipPath><clipPath id="pumpkin-c2"><path d="M142 66 C182 66 182 176 142 176 C102 176 102 66 142 66 Z"/></clipPath><clipPath id="pumpkin-c3"><path d="M100 66 C144 66 144 176 100 176 C56 176 56 66 100 66 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="76" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M92 70 L94 42 C100 36 110 38 112 44 L108 70 Z" fill="#7A5A32" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 50 C126 40 138 46 132 58 C128 64 120 60 124 54" fill="none" stroke="#4FA35E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 66 C98 66 98 176 58 176 C18 176 18 66 58 66 Z" fill="#F28C38"/>
+<g clip-path="url(#pumpkin-c1)">
+<path d="M70.0 40 L108 40 L108 200 L70.0 200 Z" fill="#D96F24"/>
+</g>
+<path d="M58 66 C98 66 98 176 58 176 C18 176 18 66 58 66 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142 66 C182 66 182 176 142 176 C102 176 102 66 142 66 Z" fill="#F28C38"/>
+<g clip-path="url(#pumpkin-c2)">
+<path d="M154.0 40 L192 40 L192 200 L154.0 200 Z" fill="#D96F24"/>
+</g>
+<path d="M142 66 C182 66 182 176 142 176 C102 176 102 66 142 66 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 66 C144 66 144 176 100 176 C56 176 56 66 100 66 Z" fill="#F28C38"/>
+<g clip-path="url(#pumpkin-c3)">
+<path d="M113.2 40 L154 40 L154 200 L113.2 200 Z" fill="#D96F24"/>
+</g>
+<path d="M100 66 C144 66 144 176 100 176 C56 176 56 66 100 66 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

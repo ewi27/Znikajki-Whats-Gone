@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="excavator-c1"><path d="M30 98 L118 98 Q126 98 126 106 L126 132 Q126 140 118 140 L30 140 Q22 140 22 132 L22 106 Q22 98 30 98 Z"/></clipPath><clipPath id="excavator-c2"><path d="M78 52 L108 52 Q116 52 116 60 L116 98 Q116 106 108 106 L78 106 Q70 106 70 98 L70 60 Q70 52 78 52 Z"/></clipPath><clipPath id="excavator-c3"><path d="M110 108 L140 40 L158 46 L128 114 Z"/></clipPath><clipPath id="excavator-c4"><path d="M144 40 L186 92 L174 102 L136 56 Z"/></clipPath></defs>
+<ellipse cx="100" cy="182" rx="80" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M35 138 L121 138 Q140 138 140 157 L140 157 Q140 176 121 176 L35 176 Q16 176 16 157 L16 157 Q16 138 35 138 Z" fill="#4B4060" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="36" cy="157" rx="9" ry="9" fill="#D9D3E3" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="62" cy="157" rx="9" ry="9" fill="#D9D3E3" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="88" cy="157" rx="9" ry="9" fill="#D9D3E3" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="114" cy="157" rx="9" ry="9" fill="#D9D3E3" stroke="#3B2D4F" stroke-width="3"/>
+<path d="M30 98 L118 98 Q126 98 126 106 L126 132 Q126 140 118 140 L30 140 Q22 140 22 132 L22 106 Q22 98 30 98 Z" fill="#F5A623"/>
+<g clip-path="url(#excavator-c1)">
+<path d="M0 126 L200 126 L200 200 L0 200 Z" fill="#D98B12"/>
+</g>
+<path d="M30 98 L118 98 Q126 98 126 106 L126 132 Q126 140 118 140 L30 140 Q22 140 22 132 L22 106 Q22 98 30 98 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 52 L108 52 Q116 52 116 60 L116 98 Q116 106 108 106 L78 106 Q70 106 70 98 L70 60 Q70 52 78 52 Z" fill="#F5A623"/>
+<g clip-path="url(#excavator-c2)">
+<path d="M0 126 L200 126 L200 200 L0 200 Z" fill="#D98B12"/>
+</g>
+<path d="M78 52 L108 52 Q116 52 116 60 L116 98 Q116 106 108 106 L78 106 Q70 106 70 98 L70 60 Q70 52 78 52 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 60 L102 60 Q108 60 108 66 L108 86 Q108 92 102 92 L84 92 Q78 92 78 86 L78 66 Q78 60 84 60 Z" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 66 L88 80" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M30 98 L42 98 Q50 98 50 106 L50 132 Q50 140 42 140 L30 140 Q22 140 22 132 L22 106 Q22 98 30 98 Z" fill="#4B4060" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 108 L140 40 L158 46 L128 114 Z" fill="#F5A623"/>
+<g clip-path="url(#excavator-c3)">
+<path d="M150 0 L200 0 L200 200 L130 200 Z" fill="#D98B12"/>
+</g>
+<path d="M110 108 L140 40 L158 46 L128 114 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144 40 L186 92 L174 102 L136 56 Z" fill="#F5A623"/>
+<g clip-path="url(#excavator-c4)">
+<path d="M170 60 L200 60 L200 200 L170 200 Z" fill="#D98B12"/>
+</g>
+<path d="M144 40 L186 92 L174 102 L136 56 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="148" cy="44" rx="7" ry="7" fill="#D9D3E3" stroke="#3B2D4F" stroke-width="3"/>
+<path d="M168 94 L196 104 L190 134 C180 140 166 132 162 120 Z" fill="#7A7290" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168 132 L166 140 M178 136 L178 144 M188 134 L190 142" fill="none" stroke="#3B2D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

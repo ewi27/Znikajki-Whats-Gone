@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs></defs>
+<ellipse cx="100" cy="184" rx="46" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 60 C100 44 104 34 112 26" fill="none" stroke="#3B2D4F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 60 C100 44 104 34 112 26" fill="none" stroke="#8A5A3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 46 C118 28 146 28 154 38 C144 54 122 56 106 46 Z" fill="#6FC17D" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="100" cy="160" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="105" cy="165" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="94" cy="154" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="86" cy="134" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="91" cy="139" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="80" cy="128" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="114" cy="134" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="119" cy="139" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="108" cy="128" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="72" cy="108" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="77" cy="113" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="66" cy="102" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="100" cy="108" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="105" cy="113" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="94" cy="102" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="128" cy="108" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="133" cy="113" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="122" cy="102" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="58" cy="82" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="63" cy="87" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="52" cy="76" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="86" cy="82" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="91" cy="87" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="80" cy="76" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="114" cy="82" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="119" cy="87" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="108" cy="76" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="142" cy="82" rx="17" ry="17" fill="#8B5FC6" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="147" cy="87" rx="9" ry="9" fill="#6F47A8" opacity="0.6"/>
+<ellipse cx="136" cy="76" rx="4" ry="5" fill="#FFFFFF" opacity="0.5"/>
+</svg>

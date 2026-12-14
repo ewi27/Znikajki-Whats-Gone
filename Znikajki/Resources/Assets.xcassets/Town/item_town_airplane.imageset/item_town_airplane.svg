@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="airplane-c1"><path d="M20 108 C20 96 34 90 52 90 L150 90 C174 90 192 100 192 112 C192 122 178 130 156 130 L40 130 C28 130 20 120 20 108 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="52" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M96 92 L124 92 L104 64 L86 64 Z" fill="#8CC4EE" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 104 L14 50 L38 50 L66 94 Z" fill="#4FA3E0" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 108 C20 96 34 90 52 90 L150 90 C174 90 192 100 192 112 C192 122 178 130 156 130 L40 130 C28 130 20 120 20 108 Z" fill="#F7F8FC"/>
+<g clip-path="url(#airplane-c1)">
+<path d="M0 116 L200 116 L200 200 L0 200 Z" fill="#DCE3EF"/>
+<path d="M0 120 L200 120 L200 126 L0 126 Z" fill="#4FA3E0"/>
+</g>
+<path d="M20 108 C20 96 34 90 52 90 L150 90 C174 90 192 100 192 112 C192 122 178 130 156 130 L40 130 C28 130 20 120 20 108 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="66" cy="104" rx="5" ry="6" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="82" cy="104" rx="5" ry="6" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="98" cy="104" rx="5" ry="6" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="114" cy="104" rx="5" ry="6" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="130" cy="104" rx="5" ry="6" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="3"/>
+<path d="M162 96 C172 96 180 100 186 108 L164 108 Z" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 116 L122 116 L98 164 L72 164 Z" fill="#3B86C8" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 112 L50 112 L42 124 L16 124 Z" fill="#4FA3E0" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

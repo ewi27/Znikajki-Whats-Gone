@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="egg-c1"><path d="M100 26 C138 26 156 86 156 120 C156 152 132 170 100 170 C68 170 44 152 44 120 C44 86 62 26 100 26 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="72" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 26 C138 26 156 86 156 120 C156 152 132 170 100 170 C68 170 44 152 44 120 C44 86 62 26 100 26 Z" fill="#FFF1D6"/>
+<g clip-path="url(#egg-c1)">
+<path d="M120 0 C180 40 170 160 100 176 L200 200 L200 0 Z" fill="#EDD6AA"/>
+<path d="M70 70 a9 7 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+<path d="M118 96 a11 9 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+<path d="M82 128 a8 6 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+<path d="M126 140 a7 5 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+</g>
+<path d="M100 26 C138 26 156 86 156 120 C156 152 132 170 100 170 C68 170 44 152 44 120 C44 86 62 26 100 26 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 52 L88 62 L96 52 L106 64 L114 54 L122 62" fill="none" stroke="#3B2D4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 158 C26 138 174 138 174 158 C174 184 26 184 26 158 Z" fill="#D9B062" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 166 L70 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 166 L98 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 172 L128 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 166 L158 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 166 L84 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 166 L146 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="apple-c1"><path d="M100 62 C82 48 50 52 40 82 C30 114 46 150 70 168 C84 178 94 174 100 170 C106 174 116 178 130 168 C154 150 170 114 160 82 C150 52 118 48 100 62 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="56" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 64 C100 50 102 40 108 30" fill="none" stroke="#3B2D4F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 64 C100 50 102 40 108 30" fill="none" stroke="#8A5A3A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 62 C82 48 50 52 40 82 C30 114 46 150 70 168 C84 178 94 174 100 170 C106 174 116 178 130 168 C154 150 170 114 160 82 C150 52 118 48 100 62 Z" fill="#E5483B"/>
+<g clip-path="url(#apple-c1)">
+<path d="M120 40 C180 70 180 160 120 186 L200 200 L200 0 Z" fill="#C33A2F"/>
+</g>
+<path d="M100 62 C82 48 50 52 40 82 C30 114 46 150 70 168 C84 178 94 174 100 170 C106 174 116 178 130 168 C154 150 170 114 160 82 C150 52 118 48 100 62 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 40 C118 24 146 24 152 32 C142 46 122 50 106 40 Z" fill="#6FC17D" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="66" cy="92" rx="7" ry="11" fill="#FFFFFF" opacity="0.55"/>
+</svg>

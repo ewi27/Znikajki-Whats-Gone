@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="balloon-c1"><path d="M100 12 C146 12 172 46 172 82 C172 114 140 134 120 146 L80 146 C60 134 28 114 28 82 C28 46 54 12 100 12 Z"/></clipPath></defs>
+<ellipse cx="100" cy="188" rx="30" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 12 C146 12 172 46 172 82 C172 114 140 134 120 146 L80 146 C60 134 28 114 28 82 C28 46 54 12 100 12 Z" fill="#E5483B"/>
+<g clip-path="url(#balloon-c1)">
+<path d="M100 0 C190 20 190 140 110 160 L200 200 L200 0 Z" fill="#C33A2F"/>
+<path d="M56 18 C42 58 48 108 74 150 L86 150 C66 108 64 58 74 10 Z" fill="#4FA3E0"/>
+<path d="M144 18 C158 58 152 108 126 150 L114 150 C134 108 136 58 126 10 Z" fill="#4FA3E0"/>
+<path d="M90 8 C84 58 86 108 94 150 L106 150 C114 108 116 58 110 8 Z" fill="#FFC845"/>
+</g>
+<path d="M100 12 C146 12 172 46 172 82 C172 114 140 134 120 146 L80 146 C60 134 28 114 28 82 C28 46 54 12 100 12 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 146 L88 166 M116 146 L112 166" fill="none" stroke="#3B2D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 162 L113 162 Q118 162 118 167 L118 179 Q118 184 113 184 L87 184 Q82 184 82 179 L82 167 Q82 162 87 162 Z" fill="#B07A4F" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82 172 L118 172" fill="none" stroke="#3B2D4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+</svg>

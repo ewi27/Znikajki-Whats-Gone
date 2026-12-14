@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="town_sticker01-c1"><circle cx="100" cy="104" r="80"/></clipPath><clipPath id="town_sticker01-c2"><path d="M144.7 108.6 C139.3 96.0 150.1 84.3 160 87.0 C170.8 83.4 180.7 96.0 175.3 108.6 C173.5 116.7 146.5 116.7 144.7 108.6 Z"/></clipPath><clipPath id="town_sticker01-car-c1"><path d="M24 150 L24 124 C24 114 32 108 44 108 L56 108 C64 82 78 70 100 70 L124 70 C144 70 156 86 164 108 L170 108 C180 108 186 118 186 128 L186 150 C186 156 182 160 176 160 L34 160 C28 160 24 156 24 150 Z"/></clipPath></defs>
+<ellipse cx="100" cy="106" rx="94" ry="94" fill="#3B2D4F" opacity="0.15"/>
+<ellipse cx="100" cy="102" rx="94" ry="94" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="4"/>
+<g clip-path="url(#town_sticker01-c1)">
+<rect x="0" y="0" width="200" height="200" fill="#CDEFF7"/>
+<path d="M38.0 60.8 C30.0 60.8 30.0 49.6 39.6 49.6 C41.2 40.0 55.6 38.4 58.8 46.4 C66.8 41.6 76.4 49.6 71.6 60.8 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 130 C60 110 140 112 190 126 L190 200 L10 200 Z" fill="#A8DB8F" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156.85 132 L157.75 114.0 L162.25 114.0 L163.15 132 Z" fill="#9A6A4A" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144.7 108.6 C139.3 96.0 150.1 84.3 160 87.0 C170.8 83.4 180.7 96.0 175.3 108.6 C173.5 116.7 146.5 116.7 144.7 108.6 Z" fill="#5DB06A"/>
+<g clip-path="url(#town_sticker01-c2)">
+<path d="M162.7 78.0 C182.5 91.5 178.0 114.0 160 118.5 L187.0 132 L187.0 78.0 Z" fill="#4A9658"/>
+</g>
+<path d="M144.7 108.6 C139.3 96.0 150.1 84.3 160 87.0 C170.8 83.4 180.7 96.0 175.3 108.6 C173.5 116.7 146.5 116.7 144.7 108.6 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 196 C40 160 140 150 190 150 L190 200 Z" fill="#8E879E" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(35 50) scale(0.62)">
+<ellipse cx="100" cy="182" rx="74" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M24 150 L24 124 C24 114 32 108 44 108 L56 108 C64 82 78 70 100 70 L124 70 C144 70 156 86 164 108 L170 108 C180 108 186 118 186 128 L186 150 C186 156 182 160 176 160 L34 160 C28 160 24 156 24 150 Z" fill="#4FA3E0"/>
+<g clip-path="url(#town_sticker01-car-c1)">
+<path d="M0 136 L200 136 L200 200 L0 200 Z" fill="#3B86C8"/>
+</g>
+<path d="M24 150 L24 124 C24 114 32 108 44 108 L56 108 C64 82 78 70 100 70 L124 70 C144 70 156 86 164 108 L170 108 C180 108 186 118 186 128 L186 150 C186 156 182 160 176 160 L34 160 C28 160 24 156 24 150 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 106 C70 90 80 80 98 80 L108 80 L108 106 Z" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 80 L124 80 C138 80 146 92 152 106 L118 106 Z" fill="#BFE3F5" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124 86 L130 98" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M113 110 L113 152" fill="none" stroke="#3B2D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 122 L134 122" fill="none" stroke="#3B2D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="180" cy="124" rx="5" ry="6" fill="#FFE08A" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="28" cy="124" rx="3.5" ry="6" fill="#E5483B" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="62" cy="160" rx="21" ry="21" fill="#4B4060" stroke="#3B2D4F" stroke-width="4.5"/>
+<ellipse cx="62" cy="160" rx="9.450000000000001" ry="9.450000000000001" fill="#D9D3E3" stroke="#3B2D4F" stroke-width="3.5"/>
+<ellipse cx="150" cy="160" rx="21" ry="21" fill="#4B4060" stroke="#3B2D4F" stroke-width="4.5"/>
+<ellipse cx="150" cy="160" rx="9.450000000000001" ry="9.450000000000001" fill="#D9D3E3" stroke="#3B2D4F" stroke-width="3.5"/>
+</g>
+<path d="M88 78 L118 78 Q122 78 122 82 L122 90 Q122 94 118 94 L88 94 Q84 94 84 90 L84 82 Q84 78 88 78 Z" fill="#F28C38" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97 78 L97 94 M109 78 L109 94" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94 78 C94 71 112 71 112 78" fill="none" stroke="#3B2D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="ocean_sticker05-c1"><circle cx="100" cy="104" r="80"/></clipPath><clipPath id="ocean_sticker05-dolphin-c1"><path d="M30 128 C54 96 100 74 148 76 C168 78 182 88 194 100 C196 104 192 108 186 108 L170 108 C158 118 140 124 118 126 C90 128 62 134 40 142 Z"/></clipPath></defs>
+<ellipse cx="100" cy="106" rx="94" ry="94" fill="#3B2D4F" opacity="0.15"/>
+<ellipse cx="100" cy="102" rx="94" ry="94" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="4"/>
+<g clip-path="url(#ocean_sticker05-c1)">
+<rect x="0" y="0" width="200" height="200" fill="#FFE7C9"/>
+<ellipse cx="56" cy="64" rx="16" ry="16" fill="#FFD45C" stroke="#3B2D4F" stroke-width="4"/>
+<path d="M0 150 Q25 140 50 150 Q75 160 100 150 Q125 140 150 150 Q175 160 200 150 L200 200 L0 200 Z" fill="#7FC4E8" stroke="#3B2D4F" stroke-width="4"/>
+</g>
+<g transform="rotate(-18 100 104)">
+<g transform="translate(40 40) scale(0.6)">
+<ellipse cx="100" cy="180" rx="64" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M44 128 L14 104 C10 118 14 126 22 132 C12 138 10 148 14 162 Z" fill="#5EC4CF" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94 80 C98 56 112 46 126 48 C118 60 116 70 118 80 Z" fill="#5EC4CF" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 128 C54 96 100 74 148 76 C168 78 182 88 194 100 C196 104 192 108 186 108 L170 108 C158 118 140 124 118 126 C90 128 62 134 40 142 Z" fill="#5EC4CF"/>
+<g clip-path="url(#ocean_sticker05-dolphin-c1)">
+<path d="M0 114 L200 114 L200 200 L0 200 Z" fill="#45A9B5"/>
+<path d="M60 132 C90 120 130 118 168 108 L186 108 L186 140 L60 140 Z" fill="#DDF5F7"/>
+</g>
+<path d="M30 128 C54 96 100 74 148 76 C168 78 182 88 194 100 C196 104 192 108 186 108 L170 108 C158 118 140 124 118 126 C90 128 62 134 40 142 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116 120 C122 136 116 148 104 152 C106 140 104 130 98 124 Z" fill="#5EC4CF" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="160" cy="92" rx="6" ry="7.199999999999999" fill="#3B2D4F"/>
+<ellipse cx="162.1" cy="89.3" rx="2.2800000000000002" ry="2.2800000000000002" fill="#FFFFFF"/>
+<ellipse cx="166" cy="104" rx="4.5" ry="3.15" fill="#FF8FA3" opacity="0.55"/>
+<path d="M174 104 C178 108 184 108 188 106" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<ellipse cx="48" cy="144" rx="5" ry="6" fill="#BFE6F5" stroke="#3B2D4F" stroke-width="2.5"/>
+<ellipse cx="150" cy="142" rx="5" ry="6" fill="#BFE6F5" stroke="#3B2D4F" stroke-width="2.5"/>
+</svg>

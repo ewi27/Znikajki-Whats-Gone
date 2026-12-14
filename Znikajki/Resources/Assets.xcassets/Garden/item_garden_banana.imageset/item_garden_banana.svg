@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="banana-c1"><path d="M42 52 C30 124 80 176 148 172 C168 170 182 160 186 144 C150 150 112 134 94 106 C80 84 76 66 78 52 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M42 52 C30 124 80 176 148 172 C168 170 182 160 186 144 C150 150 112 134 94 106 C80 84 76 66 78 52 Z" fill="#FFD23F"/>
+<g clip-path="url(#banana-c1)">
+<path d="M40 110 C80 170 160 170 190 140 L200 200 L0 200 Z" fill="#E8B820"/>
+</g>
+<path d="M42 52 C30 124 80 176 148 172 C168 170 182 160 186 144 C150 150 112 134 94 106 C80 84 76 66 78 52 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 66 C60 108 90 142 138 156" fill="none" stroke="#E8B820" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 36 L66 36 Q72 36 72 42 L72 50 Q72 56 66 56 L52 56 Q46 56 46 50 L46 42 Q46 36 52 36 Z" fill="#8A5A3A" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="186" cy="146" rx="7" ry="6" fill="#5A3A2A" stroke="#3B2D4F" stroke-width="3.5"/>
+</svg>

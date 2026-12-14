@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="dino_sticker06-c1"><circle cx="100" cy="104" r="80"/></clipPath><clipPath id="dino_sticker06-spinosaurus-c1"><path d="M10 148 C36 140 56 118 88 112 C120 108 142 120 142 140 C142 156 124 166 100 166 C70 166 36 160 10 148 Z"/></clipPath><clipPath id="dino_sticker06-spinosaurus-c2"><path d="M124 104 C124 90 138 84 154 86 L190 96 C196 100 194 108 186 110 L150 118 C136 120 124 114 124 104 Z"/></clipPath></defs>
+<ellipse cx="100" cy="106" rx="94" ry="94" fill="#3B2D4F" opacity="0.15"/>
+<ellipse cx="100" cy="102" rx="94" ry="94" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="4"/>
+<g clip-path="url(#dino_sticker06-c1)">
+<rect x="0" y="0" width="200" height="200" fill="#E3F4D8"/>
+<path d="M0 150 Q10.0 144 20.0 150 Q30.0 156 40 150 Q50.0 144 60.0 150 Q70.0 156 80 150 Q90.0 144 100.0 150 Q110.0 156 120 150 Q130.0 144 140.0 150 Q150.0 156 160 150 Q170.0 144 180.0 150 Q190.0 156 200 150 L200 260 L0 260 Z" fill="#7FC4E8" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(36 52) scale(0.58)">
+<ellipse cx="96" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M50 120 C52 66 74 44 98 44 C122 44 134 70 130 116 Z" fill="#E5634F" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 112 L59.5 60" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M82 112 L79.5 60" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M98 112 L99.5 60" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M114 112 L119.5 60" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M64 150 L84 150 L84 172 Q84 182 74 182 Q64 182 64 172 Z" fill="#237272" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 148 C36 140 56 118 88 112 C120 108 142 120 142 140 C142 156 124 166 100 166 C70 166 36 160 10 148 Z" fill="#2E8C8C"/>
+<g clip-path="url(#dino_sticker06-spinosaurus-c1)">
+<path d="M0 148 L200 148 L200 200 L0 200 Z" fill="#237272"/>
+<path d="M90 140 C102 156 120 158 140 150 L140 170 L90 170 Z" fill="#BFE6DE"/>
+</g>
+<path d="M10 148 C36 140 56 118 88 112 C120 108 142 120 142 140 C142 156 124 166 100 166 C70 166 36 160 10 148 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 152 L116 152 L116 172 Q116 182 106 182 Q96 182 96 172 Z" fill="#2E8C8C" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 128 C140 128 146 134 144 140 C140 142 134 138 130 136 Z" fill="#2E8C8C" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124 104 C124 90 138 84 154 86 L190 96 C196 100 194 108 186 110 L150 118 C136 120 124 114 124 104 Z" fill="#2E8C8C"/>
+<g clip-path="url(#dino_sticker06-spinosaurus-c2)">
+<path d="M120 110 L200 110 L200 140 L120 140 Z" fill="#237272"/>
+</g>
+<path d="M124 104 C124 90 138 84 154 86 L190 96 C196 100 194 108 186 110 L150 118 C136 120 124 114 124 104 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 112 L159 118 L162 111 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166 112 L169 118 L172 111 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 112 L179 118 L182 111 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="142" cy="96" rx="5.5" ry="6.6" fill="#3B2D4F"/>
+<ellipse cx="143.925" cy="93.525" rx="2.09" ry="2.09" fill="#FFFFFF"/>
+<ellipse cx="184" cy="98" rx="2.6" ry="2" fill="#3B2D4F"/>
+<ellipse cx="154" cy="106" rx="5" ry="3.5" fill="#FF8FA3" opacity="0.55"/>
+</g>
+<path d="M138 130 C144 120 158 120 162 130 C158 140 144 140 138 130 Z M162 130 L170 122 L170 138 Z" fill="#FFB347" stroke="#3B2D4F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="146" cy="128" rx="2" ry="2" fill="#3B2D4F"/>
+<path d="M40 152 Q50 146 60 152 Q70 158 80 152 Q90 146 100 152 Q110 158 120 152 Q130 146 140 152 Q150 158 160 152" fill="none" stroke="#3B2D4F" stroke-width="4" stroke-linecap="round"/>
+</svg>

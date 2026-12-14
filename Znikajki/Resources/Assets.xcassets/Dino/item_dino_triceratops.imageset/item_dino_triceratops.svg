@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="triceratops-c1"><path d="M30 128 C30 98 60 84 96 84 C126 84 140 98 142 120 C144 144 120 158 90 158 C56 158 30 152 30 128 Z"/></clipPath><clipPath id="triceratops-c2"><path d="M136 112 C136 96 152 90 168 94 C184 98 196 112 192 126 C188 138 172 140 156 136 C144 132 136 124 136 112 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M36 120 L6 138 L38 142 Z" fill="#F28C38" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 140 L62 140 L62 172 Q62 182 52 182 Q42 182 42 172 Z" fill="#D96F24" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 140 L122 140 L122 172 Q122 182 112 182 Q102 182 102 172 Z" fill="#D96F24" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 128 C30 98 60 84 96 84 C126 84 140 98 142 120 C144 144 120 158 90 158 C56 158 30 152 30 128 Z" fill="#F28C38"/>
+<g clip-path="url(#triceratops-c1)">
+<path d="M0 136 L200 136 L200 200 L0 200 Z" fill="#D96F24"/>
+</g>
+<path d="M30 128 C30 98 60 84 96 84 C126 84 140 98 142 120 C144 144 120 158 90 158 C56 158 30 152 30 128 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="70" cy="104" rx="7" ry="5.6000000000000005" fill="#D96F24" opacity="0.7"/>
+<ellipse cx="96" cy="98" rx="6" ry="4.800000000000001" fill="#D96F24" opacity="0.7"/>
+<ellipse cx="54" cy="118" rx="5" ry="4.0" fill="#D96F24" opacity="0.7"/>
+<path d="M62 146 L82 146 L82 172 Q82 182 72 182 Q62 182 62 172 Z" fill="#F28C38" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 146 L138 146 L138 172 Q138 182 128 182 Q118 182 118 172 Z" fill="#F28C38" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 112 C114 80 132 58 156 58 C176 60 184 82 176 104 Z" fill="#FFD08A" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="126" cy="80" rx="4" ry="4" fill="#F2A541"/>
+<ellipse cx="140" cy="66" rx="4" ry="4" fill="#F2A541"/>
+<ellipse cx="158" cy="62" rx="4" ry="4" fill="#F2A541"/>
+<ellipse cx="174" cy="72" rx="4" ry="4" fill="#F2A541"/>
+<path d="M148 96 L156 58 L162 96 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136 112 C136 96 152 90 168 94 C184 98 196 112 192 126 C188 138 172 140 156 136 C144 132 136 124 136 112 Z" fill="#F28C38"/>
+<g clip-path="url(#triceratops-c2)">
+<path d="M136 128 L200 128 L200 200 L136 200 Z" fill="#D96F24"/>
+</g>
+<path d="M136 112 C136 96 152 90 168 94 C184 98 196 112 192 126 C188 138 172 140 156 136 C144 132 136 124 136 112 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170 98 L182 64 L184 100 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M188 112 L198 100 L194 118 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="164" cy="112" rx="6.5" ry="7.8" fill="#3B2D4F"/>
+<ellipse cx="166.275" cy="109.075" rx="2.47" ry="2.47" fill="#FFFFFF"/>
+<ellipse cx="176" cy="126" rx="6" ry="4.199999999999999" fill="#FF8FA3" opacity="0.55"/>
+<path d="M180 132 C184 134 188 132 190 128" fill="none" stroke="#3B2D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

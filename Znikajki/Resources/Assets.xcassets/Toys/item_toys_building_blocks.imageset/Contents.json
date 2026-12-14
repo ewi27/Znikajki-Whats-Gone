@@ -1,0 +1,15 @@
+{
+  "images": [
+    {
+      "filename": "item_toys_building_blocks.svg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "preserves-vector-representation": true
+  }
+}

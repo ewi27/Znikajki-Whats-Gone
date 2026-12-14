@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="cherries-c1"><path d="M72 116 C92 116 104 132 104 150 C104 168 90 178 72 178 C54 178 40 168 40 150 C40 132 52 116 72 116 Z"/></clipPath><clipPath id="cherries-c2"><path d="M132 108 C152 108 164 124 164 142 C164 160 150 170 132 170 C114 170 100 160 100 142 C100 124 112 108 132 108 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M72 132 C80 96 96 62 112 40" fill="none" stroke="#3B2D4F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 132 C80 96 96 62 112 40" fill="none" stroke="#8A5A3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 124 C128 92 120 62 112 40" fill="none" stroke="#3B2D4F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 124 C128 92 120 62 112 40" fill="none" stroke="#8A5A3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 42 C126 26 152 28 158 36 C148 50 126 52 112 42 Z" fill="#6FC17D" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 116 C92 116 104 132 104 150 C104 168 90 178 72 178 C54 178 40 168 40 150 C40 132 52 116 72 116 Z" fill="#C8233A"/>
+<g clip-path="url(#cherries-c1)">
+<path d="M78 106 C122 136 102 186 72 186 L132 206 L132 106 Z" fill="#A21A2E"/>
+</g>
+<path d="M72 116 C92 116 104 132 104 150 C104 168 90 178 72 178 C54 178 40 168 40 150 C40 132 52 116 72 116 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="60" cy="140" rx="5" ry="8" fill="#FFFFFF" opacity="0.55"/>
+<path d="M132 108 C152 108 164 124 164 142 C164 160 150 170 132 170 C114 170 100 160 100 142 C100 124 112 108 132 108 Z" fill="#C8233A"/>
+<g clip-path="url(#cherries-c2)">
+<path d="M138 98 C182 128 162 178 132 178 L192 198 L192 98 Z" fill="#A21A2E"/>
+</g>
+<path d="M132 108 C152 108 164 124 164 142 C164 160 150 170 132 170 C114 170 100 160 100 142 C100 124 112 108 132 108 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="120" cy="132" rx="5" ry="8" fill="#FFFFFF" opacity="0.55"/>
+</svg>

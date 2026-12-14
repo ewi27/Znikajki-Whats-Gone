@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="volcano-c1"><path d="M18 182 L74 74 C82 62 118 62 126 74 L182 182 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="82" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<ellipse cx="86" cy="40" rx="16" ry="13.6" fill="#E3DEEA" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="108" cy="28" rx="13" ry="11.049999999999999" fill="#E3DEEA" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="124" cy="44" rx="11" ry="9.35" fill="#E3DEEA" stroke="#3B2D4F" stroke-width="4"/>
+<path d="M18 182 L74 74 C82 62 118 62 126 74 L182 182 Z" fill="#9A6A4A"/>
+<g clip-path="url(#volcano-c1)">
+<path d="M100 60 L200 60 L200 200 L120 200 Z" fill="#7E5438"/>
+</g>
+<path d="M18 182 L74 74 C82 62 118 62 126 74 L182 182 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74 74 C82 62 118 62 126 74 L124 88 C116 82 114 110 104 100 C98 120 90 96 86 104 C82 92 78 92 76 90 Z" fill="#F25C2E" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="100" cy="72" rx="16" ry="5" fill="#FFC845"/>
+<ellipse cx="70" cy="46" rx="5" ry="5" fill="#F25C2E" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="136" cy="56" rx="5" ry="5" fill="#F25C2E" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="60" cy="62" rx="5" ry="5" fill="#F25C2E" stroke="#3B2D4F" stroke-width="3"/>
+<path d="M50 150 L70 140 M130 150 L150 138" fill="none" stroke="#7E5438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

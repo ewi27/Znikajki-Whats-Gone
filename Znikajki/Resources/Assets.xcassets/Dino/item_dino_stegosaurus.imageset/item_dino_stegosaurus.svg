@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="stegosaurus-c1"><path d="M26 138 C30 110 60 94 96 94 C128 94 150 110 152 128 C154 146 136 156 110 156 L60 156 C40 156 26 150 26 138 Z"/></clipPath><clipPath id="stegosaurus-c2"><path d="M144 122 C148 106 166 102 180 108 C194 114 196 128 186 136 C174 144 152 140 144 122 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M35 116 L37 96 L48 82 L59 96 L61 116 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M59 104 L61 84 L72 64 L83 84 L85 104 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 100 L87 80 L98 58 L109 80 L111 100 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M111 108 L113 88 L124 70 L135 88 L137 108 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M133 122 L135 102 L146 90 L157 102 L159 122 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M32 132 L8 116 L28 146 Z" fill="#8B6FD6" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M14 120 L4 104 L20 118 Z M20 130 L8 128 L22 136 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 140 L60 140 L60 172 Q60 182 50 182 Q40 182 40 172 Z" fill="#7258BE" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 140 L130 140 L130 172 Q130 182 120 182 Q110 182 110 172 Z" fill="#7258BE" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M26 138 C30 110 60 94 96 94 C128 94 150 110 152 128 C154 146 136 156 110 156 L60 156 C40 156 26 150 26 138 Z" fill="#8B6FD6"/>
+<g clip-path="url(#stegosaurus-c1)">
+<path d="M0 134 L200 134 L200 200 L0 200 Z" fill="#7258BE"/>
+</g>
+<path d="M26 138 C30 110 60 94 96 94 C128 94 150 110 152 128 C154 146 136 156 110 156 L60 156 C40 156 26 150 26 138 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 146 L82 146 L82 172 Q82 182 72 182 Q62 182 62 172 Z" fill="#8B6FD6" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 146 L146 146 L146 172 Q146 182 136 182 Q126 182 126 172 Z" fill="#8B6FD6" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144 122 C148 106 166 102 180 108 C194 114 196 128 186 136 C174 144 152 140 144 122 Z" fill="#8B6FD6"/>
+<g clip-path="url(#stegosaurus-c2)">
+<path d="M140 130 L200 130 L200 200 L140 200 Z" fill="#7258BE"/>
+</g>
+<path d="M144 122 C148 106 166 102 180 108 C194 114 196 128 186 136 C174 144 152 140 144 122 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="172" cy="116" rx="5.5" ry="6.6" fill="#3B2D4F"/>
+<ellipse cx="173.925" cy="113.525" rx="2.09" ry="2.09" fill="#FFFFFF"/>
+<ellipse cx="182" cy="128" rx="5" ry="3.5" fill="#FF8FA3" opacity="0.55"/>
+</svg>

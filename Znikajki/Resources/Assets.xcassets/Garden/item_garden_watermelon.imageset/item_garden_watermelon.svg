@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs></defs>
+<ellipse cx="100" cy="184" rx="74" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M22 90 L178 90 C178 140 144 174 100 174 C56 174 22 140 22 90 Z" fill="#4FA35E" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 90 L170 90 C170 134 140 164 100 164 C60 164 30 134 30 90 Z" fill="#D9F2B4"/>
+<path d="M36 90 L164 90 C164 130 136 156 100 156 C64 156 36 130 36 90 Z" fill="#F25C6B" stroke="#3B2D4F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 102 C70 108 69 113 66 113 C63 113 62 108 66 102 Z" fill="#3B2D4F" stroke="#3B2D4F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 98 C104 104 103 109 100 109 C97 109 96 104 100 98 Z" fill="#3B2D4F" stroke="#3B2D4F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134 102 C138 108 137 113 134 113 C131 113 130 108 134 102 Z" fill="#3B2D4F" stroke="#3B2D4F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82 124 C86 130 85 135 82 135 C79 135 78 130 82 124 Z" fill="#3B2D4F" stroke="#3B2D4F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 124 C122 130 121 135 118 135 C115 135 114 130 118 124 Z" fill="#3B2D4F" stroke="#3B2D4F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 140 C104 146 103 151 100 151 C97 151 96 146 100 140 Z" fill="#3B2D4F" stroke="#3B2D4F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 90 L178 90" fill="none" stroke="#3B2D4F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 152.0 L44 154.0" fill="none" stroke="#2F6E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<path d="M70 161.0 L74 163.0" fill="none" stroke="#2F6E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<path d="M100 170.0 L104 172.0" fill="none" stroke="#2F6E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<path d="M130 161.0 L134 163.0" fill="none" stroke="#2F6E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<path d="M160 152.0 L164 154.0" fill="none" stroke="#2F6E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</svg>

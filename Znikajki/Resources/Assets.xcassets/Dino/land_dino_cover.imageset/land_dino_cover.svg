@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+<defs><clipPath id="dino_cover-volcano-c1"><path d="M18 182 L74 74 C82 62 118 62 126 74 L182 182 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c1"><path d="M90 178 C94 140 94 104 104 70 L118 72 C110 104 110 142 110 178 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c2"><path d="M110 66 C90 40 52 36 24 56 C48 54 74 62 102 76 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c3"><path d="M110 66 C132 40 170 38 192 60 C168 56 142 62 116 78 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c4"><path d="M108 70 C88 70 58 86 46 116 C66 98 88 86 106 80 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c5"><path d="M112 70 C134 72 160 90 166 118 C150 98 130 86 114 82 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c6"><path d="M110 66 C104 40 112 20 128 10 C122 30 120 48 116 68 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c1"><path d="M90 178 C94 140 94 104 104 70 L118 72 C110 104 110 142 110 178 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c2"><path d="M110 66 C90 40 52 36 24 56 C48 54 74 62 102 76 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c3"><path d="M110 66 C132 40 170 38 192 60 C168 56 142 62 116 78 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c4"><path d="M108 70 C88 70 58 86 46 116 C66 98 88 86 106 80 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c5"><path d="M112 70 C134 72 160 90 166 118 C150 98 130 86 114 82 Z"/></clipPath><clipPath id="dino_cover-palm_tree-c6"><path d="M110 66 C104 40 112 20 128 10 C122 30 120 48 116 68 Z"/></clipPath><clipPath id="dino_cover-brachiosaurus-c1"><path d="M108 118 C112 84 122 56 136 38 L156 46 C146 64 138 94 134 126 Z"/></clipPath><clipPath id="dino_cover-brachiosaurus-c2"><path d="M38 146 C38 120 62 106 92 106 C122 106 142 120 142 144 C142 160 122 166 92 166 C62 166 38 162 38 146 Z"/></clipPath><clipPath id="dino_cover-brachiosaurus-c3"><path d="M130 40 C130 24 146 16 162 18 C178 20 188 30 186 42 C184 52 168 56 154 54 C140 52 130 50 130 40 Z"/></clipPath><clipPath id="dino_cover-tyrannosaurus-c1"><path d="M14 136 C36 134 58 118 78 104 C96 92 114 92 124 106 C134 120 132 148 118 160 C104 170 80 168 66 160 C50 152 32 146 14 136 Z"/></clipPath><clipPath id="dino_cover-tyrannosaurus-c2"><path d="M100 70 C100 44 124 30 150 32 C172 34 188 48 188 66 C188 82 176 94 160 96 L130 98 C112 98 100 86 100 70 Z"/></clipPath><clipPath id="dino_cover-egg-c1"><path d="M100 26 C138 26 156 86 156 120 C156 152 132 170 100 170 C68 170 44 152 44 120 C44 86 62 26 100 26 Z"/></clipPath></defs>
+<rect width="400" height="240" fill="#FCE3C2"/>
+<ellipse cx="60" cy="46" rx="24" ry="24" fill="#FFD45C" stroke="#3B2D4F" stroke-width="4"/>
+<path d="M312.0 45.4 C303.0 45.4 303.0 32.8 313.8 32.8 C315.6 22.0 331.8 20.2 335.4 29.2 C344.4 23.8 355.2 32.8 349.8 45.4 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 176 Q10.0 170 20.0 176 Q30.0 182 40 176 Q50.0 170 60.0 176 Q70.0 182 80 176 Q90.0 170 100.0 176 Q110.0 182 120 176 Q130.0 170 140.0 176 Q150.0 182 160 176 Q170.0 170 180.0 176 Q190.0 182 200 176 Q210.0 170 220.0 176 Q230.0 182 240 176 Q250.0 170 260.0 176 Q270.0 182 280 176 Q290.0 170 300.0 176 Q310.0 182 320 176 Q330.0 170 340.0 176 Q350.0 182 360 176 Q370.0 170 380.0 176 Q390.0 182 400 176 L400 260 L0 260 Z" fill="#7FC4E8" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 196 C40 150 120 132 200 132 C280 132 360 150 380 196 Z" fill="#F2D9A6" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 178 C90 150 150 140 200 140 C250 140 310 150 340 178 Z" fill="#8FCB7C" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(150 20) scale(0.62)">
+<ellipse cx="100" cy="184" rx="82" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<ellipse cx="86" cy="40" rx="16" ry="13.6" fill="#E3DEEA" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="108" cy="28" rx="13" ry="11.049999999999999" fill="#E3DEEA" stroke="#3B2D4F" stroke-width="4"/>
+<ellipse cx="124" cy="44" rx="11" ry="9.35" fill="#E3DEEA" stroke="#3B2D4F" stroke-width="4"/>
+<path d="M18 182 L74 74 C82 62 118 62 126 74 L182 182 Z" fill="#9A6A4A"/>
+<g clip-path="url(#dino_cover-volcano-c1)">
+<path d="M100 60 L200 60 L200 200 L120 200 Z" fill="#7E5438"/>
+</g>
+<path d="M18 182 L74 74 C82 62 118 62 126 74 L182 182 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74 74 C82 62 118 62 126 74 L124 88 C116 82 114 110 104 100 C98 120 90 96 86 104 C82 92 78 92 76 90 Z" fill="#F25C2E" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="100" cy="72" rx="16" ry="5" fill="#FFC845"/>
+<ellipse cx="70" cy="46" rx="5" ry="5" fill="#F25C2E" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="136" cy="56" rx="5" ry="5" fill="#F25C2E" stroke="#3B2D4F" stroke-width="3"/>
+<ellipse cx="60" cy="62" rx="5" ry="5" fill="#F25C2E" stroke="#3B2D4F" stroke-width="3"/>
+<path d="M50 150 L70 140 M130 150 L150 138" fill="none" stroke="#7E5438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(40 60) scale(0.6)">
+<ellipse cx="100" cy="184" rx="56" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M48 182 C56 164 144 164 152 182 Z" fill="#F2D9A6" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 178 C94 140 94 104 104 70 L118 72 C110 104 110 142 110 178 Z" fill="#B07A4F"/>
+<g clip-path="url(#dino_cover-palm_tree-c1)">
+<path d="M108 60 L200 60 L200 200 L106 200 Z" fill="#93623B"/>
+</g>
+<path d="M90 178 C94 140 94 104 104 70 L118 72 C110 104 110 142 110 178 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99.8 90 C102 94 106 94 112 90" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99.4 110 C102 114 106 114 112 110" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99.0 130 C102 134 106 134 112 130" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98.6 150 C102 154 106 154 112 150" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98.28 166 C102 170 106 170 112 166" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 66 C90 40 52 36 24 56 C48 54 74 62 102 76 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c2)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M110 66 C90 40 52 36 24 56 C48 54 74 62 102 76 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 66 C132 40 170 38 192 60 C168 56 142 62 116 78 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c3)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M110 66 C132 40 170 38 192 60 C168 56 142 62 116 78 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 70 C88 70 58 86 46 116 C66 98 88 86 106 80 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c4)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M108 70 C88 70 58 86 46 116 C66 98 88 86 106 80 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 70 C134 72 160 90 166 118 C150 98 130 86 114 82 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c5)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M112 70 C134 72 160 90 166 118 C150 98 130 86 114 82 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 66 C104 40 112 20 128 10 C122 30 120 48 116 68 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c6)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M110 66 C104 40 112 20 128 10 C122 30 120 48 116 68 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="102" cy="80" rx="7" ry="7" fill="#7A4E2E" stroke="#3B2D4F" stroke-width="3.5"/>
+<ellipse cx="116" cy="82" rx="7" ry="7" fill="#7A4E2E" stroke="#3B2D4F" stroke-width="3.5"/>
+<ellipse cx="110" cy="90" rx="7" ry="7" fill="#7A4E2E" stroke="#3B2D4F" stroke-width="3.5"/>
+</g>
+<g transform="translate(300 70) scale(0.52)">
+<ellipse cx="100" cy="184" rx="56" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M48 182 C56 164 144 164 152 182 Z" fill="#F2D9A6" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 178 C94 140 94 104 104 70 L118 72 C110 104 110 142 110 178 Z" fill="#B07A4F"/>
+<g clip-path="url(#dino_cover-palm_tree-c1)">
+<path d="M108 60 L200 60 L200 200 L106 200 Z" fill="#93623B"/>
+</g>
+<path d="M90 178 C94 140 94 104 104 70 L118 72 C110 104 110 142 110 178 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99.8 90 C102 94 106 94 112 90" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99.4 110 C102 114 106 114 112 110" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99.0 130 C102 134 106 134 112 130" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98.6 150 C102 154 106 154 112 150" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98.28 166 C102 170 106 170 112 166" fill="none" stroke="#7A4E2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 66 C90 40 52 36 24 56 C48 54 74 62 102 76 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c2)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M110 66 C90 40 52 36 24 56 C48 54 74 62 102 76 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 66 C132 40 170 38 192 60 C168 56 142 62 116 78 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c3)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M110 66 C132 40 170 38 192 60 C168 56 142 62 116 78 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 70 C88 70 58 86 46 116 C66 98 88 86 106 80 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c4)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M108 70 C88 70 58 86 46 116 C66 98 88 86 106 80 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 70 C134 72 160 90 166 118 C150 98 130 86 114 82 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c5)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M112 70 C134 72 160 90 166 118 C150 98 130 86 114 82 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 66 C104 40 112 20 128 10 C122 30 120 48 116 68 Z" fill="#4FA35E"/>
+<g clip-path="url(#dino_cover-palm_tree-c6)">
+<path d="M110 76 L200 76 L200 200 L110 200 Z" fill="#3C8A4C"/>
+</g>
+<path d="M110 66 C104 40 112 20 128 10 C122 30 120 48 116 68 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="102" cy="80" rx="7" ry="7" fill="#7A4E2E" stroke="#3B2D4F" stroke-width="3.5"/>
+<ellipse cx="116" cy="82" rx="7" ry="7" fill="#7A4E2E" stroke="#3B2D4F" stroke-width="3.5"/>
+<ellipse cx="110" cy="90" rx="7" ry="7" fill="#7A4E2E" stroke="#3B2D4F" stroke-width="3.5"/>
+</g>
+<g transform="translate(222 56) scale(0.6)">
+<ellipse cx="94" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M46 140 L8 156 L46 158 Z" fill="#6FB6E8" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48 148 L68 148 L68 172 Q68 182 58 182 Q48 182 48 172 Z" fill="#5598CC" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 148 L122 148 L122 172 Q122 182 112 182 Q102 182 102 172 Z" fill="#5598CC" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 118 C112 84 122 56 136 38 L156 46 C146 64 138 94 134 126 Z" fill="#6FB6E8"/>
+<g clip-path="url(#dino_cover-brachiosaurus-c1)">
+<path d="M146 30 L200 30 L200 140 L134 140 Z" fill="#5598CC"/>
+</g>
+<path d="M108 118 C112 84 122 56 136 38 L156 46 C146 64 138 94 134 126 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38 146 C38 120 62 106 92 106 C122 106 142 120 142 144 C142 160 122 166 92 166 C62 166 38 162 38 146 Z" fill="#6FB6E8"/>
+<g clip-path="url(#dino_cover-brachiosaurus-c2)">
+<path d="M0 148 L200 148 L200 200 L0 200 Z" fill="#5598CC"/>
+</g>
+<path d="M38 146 C38 120 62 106 92 106 C122 106 142 120 142 144 C142 160 122 166 92 166 C62 166 38 162 38 146 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="70" cy="124" rx="7" ry="5.6000000000000005" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="96" cy="118" rx="6" ry="4.800000000000001" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="120" cy="128" rx="5" ry="4.0" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="128" cy="84" rx="4" ry="3.2" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="134" cy="66" rx="4" ry="3.2" fill="#5598CC" opacity="0.7"/>
+<path d="M68 152 L88 152 L88 172 Q88 182 78 182 Q68 182 68 172 Z" fill="#6FB6E8" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 152 L138 152 L138 172 Q138 182 128 182 Q118 182 118 172 Z" fill="#6FB6E8" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 40 C130 24 146 16 162 18 C178 20 188 30 186 42 C184 52 168 56 154 54 C140 52 130 50 130 40 Z" fill="#6FB6E8"/>
+<g clip-path="url(#dino_cover-brachiosaurus-c3)">
+<path d="M130 46 L200 46 L200 80 L130 80 Z" fill="#5598CC"/>
+</g>
+<path d="M130 40 C130 24 146 16 162 18 C178 20 188 30 186 42 C184 52 168 56 154 54 C140 52 130 50 130 40 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="156" cy="34" rx="5.5" ry="6.6" fill="#3B2D4F"/>
+<ellipse cx="157.925" cy="31.525" rx="2.09" ry="2.09" fill="#FFFFFF"/>
+<ellipse cx="168" cy="46" rx="5" ry="3.5" fill="#FF8FA3" opacity="0.55"/>
+<path d="M172 48 C176 50 180 48 182 44" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(90 92) scale(0.5)">
+<ellipse cx="96" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M65 150 L87 150 L87 171 Q87 182 76 182 Q65 182 65 171 Z" fill="#478F53" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M14 136 C36 134 58 118 78 104 C96 92 114 92 124 106 C134 120 132 148 118 160 C104 170 80 168 66 160 C50 152 32 146 14 136 Z" fill="#5DB06A"/>
+<g clip-path="url(#dino_cover-tyrannosaurus-c1)">
+<path d="M0 146 L200 146 L200 200 L0 200 Z" fill="#478F53"/>
+<path d="M86 128 C96 146 110 152 124 146 L124 170 L80 170 Z" fill="#E3F2C4"/>
+</g>
+<path d="M14 136 C36 134 58 118 78 104 C96 92 114 92 124 106 C134 120 132 148 118 160 C104 170 80 168 66 160 C50 152 32 146 14 136 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="58" cy="122" rx="5" ry="4.0" fill="#478F53" opacity="0.7"/>
+<ellipse cx="74" cy="112" rx="6" ry="4.800000000000001" fill="#478F53" opacity="0.7"/>
+<ellipse cx="44" cy="132" rx="4" ry="3.2" fill="#478F53" opacity="0.7"/>
+<path d="M93 150 L115 150 L115 171 Q115 182 104 182 Q93 182 93 171 Z" fill="#5DB06A" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 114 C130 112 138 118 136 126 C132 128 126 124 118 122 Z" fill="#5DB06A" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 70 C100 44 124 30 150 32 C172 34 188 48 188 66 C188 82 176 94 160 96 L130 98 C112 98 100 86 100 70 Z" fill="#5DB06A"/>
+<g clip-path="url(#dino_cover-tyrannosaurus-c2)">
+<path d="M150 20 C200 40 200 90 170 110 L200 110 L200 0 Z" fill="#478F53"/>
+</g>
+<path d="M100 70 C100 44 124 30 150 32 C172 34 188 48 188 66 C188 82 176 94 160 96 L130 98 C112 98 100 86 100 70 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136 84 C150 90 166 90 182 82" fill="none" stroke="#3B2D4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M148 86 L152 93 L156 85 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160 86 L164 93 L168 85 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172 86 L176 93 L180 85 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="136" cy="56" rx="6.5" ry="7.8" fill="#3B2D4F"/>
+<ellipse cx="138.275" cy="53.075" rx="2.47" ry="2.47" fill="#FFFFFF"/>
+<ellipse cx="178" cy="52" rx="3" ry="2.4" fill="#3B2D4F"/>
+<ellipse cx="150" cy="72" rx="7" ry="4.8999999999999995" fill="#FF8FA3" opacity="0.55"/>
+</g>
+<g transform="translate(186 140) scale(0.26)">
+<ellipse cx="100" cy="184" rx="72" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 26 C138 26 156 86 156 120 C156 152 132 170 100 170 C68 170 44 152 44 120 C44 86 62 26 100 26 Z" fill="#FFF1D6"/>
+<g clip-path="url(#dino_cover-egg-c1)">
+<path d="M120 0 C180 40 170 160 100 176 L200 200 L200 0 Z" fill="#EDD6AA"/>
+<path d="M70 70 a9 7 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+<path d="M118 96 a11 9 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+<path d="M82 128 a8 6 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+<path d="M126 140 a7 5 0 1 0 0.1 0 Z" fill="#8FCB7C"/>
+</g>
+<path d="M100 26 C138 26 156 86 156 120 C156 152 132 170 100 170 C68 170 44 152 44 120 C44 86 62 26 100 26 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 52 L88 62 L96 52 L106 64 L114 54 L122 62" fill="none" stroke="#3B2D4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 158 C26 138 174 138 174 158 C174 184 26 184 26 158 Z" fill="#D9B062" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 166 L70 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 166 L98 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 172 L128 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 166 L158 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 166 L84 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 166 L146 170" fill="none" stroke="#A98236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M0 214 Q10.0 208 20.0 214 Q30.0 220 40 214 Q50.0 208 60.0 214 Q70.0 220 80 214 Q90.0 208 100.0 214 Q110.0 220 120 214 Q130.0 208 140.0 214 Q150.0 220 160 214 Q170.0 208 180.0 214 Q190.0 220 200 214 Q210.0 208 220.0 214 Q230.0 220 240 214 Q250.0 208 260.0 214 Q270.0 220 280 214 Q290.0 208 300.0 214 Q310.0 220 320 214 Q330.0 208 340.0 214 Q350.0 220 360 214 Q370.0 208 380.0 214 Q390.0 220 400 214 L400 260 L0 260 Z" fill="#5FB0DE" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

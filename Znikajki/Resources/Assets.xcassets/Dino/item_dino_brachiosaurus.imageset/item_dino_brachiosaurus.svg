@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="brachiosaurus-c1"><path d="M108 118 C112 84 122 56 136 38 L156 46 C146 64 138 94 134 126 Z"/></clipPath><clipPath id="brachiosaurus-c2"><path d="M38 146 C38 120 62 106 92 106 C122 106 142 120 142 144 C142 160 122 166 92 166 C62 166 38 162 38 146 Z"/></clipPath><clipPath id="brachiosaurus-c3"><path d="M130 40 C130 24 146 16 162 18 C178 20 188 30 186 42 C184 52 168 56 154 54 C140 52 130 50 130 40 Z"/></clipPath></defs>
+<ellipse cx="94" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M46 140 L8 156 L46 158 Z" fill="#6FB6E8" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48 148 L68 148 L68 172 Q68 182 58 182 Q48 182 48 172 Z" fill="#5598CC" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 148 L122 148 L122 172 Q122 182 112 182 Q102 182 102 172 Z" fill="#5598CC" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 118 C112 84 122 56 136 38 L156 46 C146 64 138 94 134 126 Z" fill="#6FB6E8"/>
+<g clip-path="url(#brachiosaurus-c1)">
+<path d="M146 30 L200 30 L200 140 L134 140 Z" fill="#5598CC"/>
+</g>
+<path d="M108 118 C112 84 122 56 136 38 L156 46 C146 64 138 94 134 126 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38 146 C38 120 62 106 92 106 C122 106 142 120 142 144 C142 160 122 166 92 166 C62 166 38 162 38 146 Z" fill="#6FB6E8"/>
+<g clip-path="url(#brachiosaurus-c2)">
+<path d="M0 148 L200 148 L200 200 L0 200 Z" fill="#5598CC"/>
+</g>
+<path d="M38 146 C38 120 62 106 92 106 C122 106 142 120 142 144 C142 160 122 166 92 166 C62 166 38 162 38 146 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="70" cy="124" rx="7" ry="5.6000000000000005" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="96" cy="118" rx="6" ry="4.800000000000001" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="120" cy="128" rx="5" ry="4.0" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="128" cy="84" rx="4" ry="3.2" fill="#5598CC" opacity="0.7"/>
+<ellipse cx="134" cy="66" rx="4" ry="3.2" fill="#5598CC" opacity="0.7"/>
+<path d="M68 152 L88 152 L88 172 Q88 182 78 182 Q68 182 68 172 Z" fill="#6FB6E8" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 152 L138 152 L138 172 Q138 182 128 182 Q118 182 118 172 Z" fill="#6FB6E8" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 40 C130 24 146 16 162 18 C178 20 188 30 186 42 C184 52 168 56 154 54 C140 52 130 50 130 40 Z" fill="#6FB6E8"/>
+<g clip-path="url(#brachiosaurus-c3)">
+<path d="M130 46 L200 46 L200 80 L130 80 Z" fill="#5598CC"/>
+</g>
+<path d="M130 40 C130 24 146 16 162 18 C178 20 188 30 186 42 C184 52 168 56 154 54 C140 52 130 50 130 40 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="156" cy="34" rx="5.5" ry="6.6" fill="#3B2D4F"/>
+<ellipse cx="157.925" cy="31.525" rx="2.09" ry="2.09" fill="#FFFFFF"/>
+<ellipse cx="168" cy="46" rx="5" ry="3.5" fill="#FF8FA3" opacity="0.55"/>
+<path d="M172 48 C176 50 180 48 182 44" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

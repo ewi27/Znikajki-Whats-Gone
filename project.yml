@@ -1,0 +1,114 @@
+name: Znikajki
+
+options:
+  bundleIdPrefix: com.ewi27
+  deploymentTarget:
+    iOS: "18.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
+    ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: YES
+    DEVELOPMENT_TEAM: 63QPDPBL92
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  Znikajki:
+    type: application
+    platform: iOS
+    sources:
+      - path: Znikajki
+    info:
+      path: Znikajki/Info.plist
+      properties:
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, pl]
+        CFBundleDisplayName: "What's Gone?"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        ITSAppUsesNonExemptEncryption: false
+        UIUserInterfaceStyle: Light
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchFox
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations~iphone:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ewi27.znikajki
+        PRODUCT_NAME: Znikajki
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "2"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+    postBuildScripts:
+      - name: Block placeholder assets in archives (SPEC F-15)
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/Znikajki/Resources/Placeholders.xcassets
+        script: |
+          # Archives (ACTION=install) must not contain placeholder art. Debug/Release simulator builds are allowed.
+          if [ "${ACTION}" = "install" ]; then
+            COUNT=$(ls -1d "${SRCROOT}/Znikajki/Resources/Placeholders.xcassets/"*.imageset 2>/dev/null | wc -l | tr -d ' ')
+            if [ "${COUNT}" != "0" ]; then
+              echo "error: ${COUNT} placeholder asset(s) in Placeholders.xcassets. Replace them with final art before archiving (SPEC F-15)."
+              exit 1
+            fi
+          fi
+
+  ZnikajkiTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ZnikajkiTests
+    dependencies:
+      - target: Znikajki
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ewi27.znikajki.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+  ZnikajkiUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: ZnikajkiUITests
+    dependencies:
+      - target: Znikajki
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ewi27.znikajki.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Znikajki
+
+schemes:
+  Znikajki:
+    build:
+      targets:
+        Znikajki: all
+    test:
+      config: Debug
+      targets:
+        - ZnikajkiTests
+        - ZnikajkiUITests
+      gatherCoverageData: false

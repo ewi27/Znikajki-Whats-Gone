@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="strawberry-c1"><path d="M100 178 C70 162 40 124 42 92 C44 66 66 58 100 62 C134 58 156 66 158 92 C160 124 130 162 100 178 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="48" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 178 C70 162 40 124 42 92 C44 66 66 58 100 62 C134 58 156 66 158 92 C160 124 130 162 100 178 Z" fill="#E8414F"/>
+<g clip-path="url(#strawberry-c1)">
+<path d="M118 40 C180 80 160 160 110 186 L200 200 L200 0 Z" fill="#C92F3C"/>
+</g>
+<path d="M100 178 C70 162 40 124 42 92 C44 66 66 58 100 62 C134 58 156 66 158 92 C160 124 130 162 100 178 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="70" cy="94" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="100" cy="88" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="130" cy="94" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="82" cy="118" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="118" cy="118" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="100" cy="142" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="64" cy="120" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="136" cy="120" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="90" cy="160" rx="3" ry="4.5" fill="#FFE08A"/>
+<ellipse cx="110" cy="160" rx="3" ry="4.5" fill="#FFE08A"/>
+<path d="M64 68 L80 50 L90 64 L100 42 L110 64 L120 50 L136 68 C120 78 80 78 64 68 Z" fill="#6FC17D" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 50 L102 30" fill="none" stroke="#3B2D4F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 50 L102 30" fill="none" stroke="#8A5A3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

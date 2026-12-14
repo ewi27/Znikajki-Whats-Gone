@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="dino_sticker04-c1"><circle cx="100" cy="104" r="80"/></clipPath><clipPath id="dino_sticker04-pteranodon-c1"><path d="M94 98 L10 76 C24 106 48 126 94 126 Z"/></clipPath><clipPath id="dino_sticker04-pteranodon-c2"><path d="M106 98 L190 76 C176 106 152 126 106 126 Z"/></clipPath><clipPath id="dino_sticker04-pteranodon-c3"><path d="M86 96 C86 82 114 82 114 96 L110 138 C108 150 92 150 90 138 Z"/></clipPath><clipPath id="dino_sticker04-pteranodon-c4"><path d="M78 68 C78 46 122 46 122 68 C122 86 110 94 100 94 C90 94 78 86 78 68 Z"/></clipPath></defs>
+<ellipse cx="100" cy="106" rx="94" ry="94" fill="#3B2D4F" opacity="0.15"/>
+<ellipse cx="100" cy="102" rx="94" ry="94" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="4"/>
+<g clip-path="url(#dino_sticker04-c1)">
+<rect x="0" y="0" width="200" height="200" fill="#FCE3C2"/>
+<ellipse cx="56" cy="64" rx="18" ry="18" fill="#FFD45C" stroke="#3B2D4F" stroke-width="4"/>
+<path d="M0 150 Q10.0 144 20.0 150 Q30.0 156 40 150 Q50.0 144 60.0 150 Q70.0 156 80 150 Q90.0 144 100.0 150 Q110.0 156 120 150 Q130.0 144 140.0 150 Q150.0 156 160 150 Q170.0 144 180.0 150 Q190.0 156 200 150 L200 260 L0 260 Z" fill="#7FC4E8" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 168 Q10.0 162 20.0 168 Q30.0 174 40 168 Q50.0 162 60.0 168 Q70.0 174 80 168 Q90.0 162 100.0 168 Q110.0 174 120 168 Q130.0 162 140.0 168 Q150.0 174 160 168 Q170.0 162 180.0 168 Q190.0 174 200 168 L200 260 L0 260 Z" fill="#5FB0DE" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(36 34) scale(0.64)">
+<ellipse cx="100" cy="186" rx="40" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M94 98 L10 76 C24 106 48 126 94 126 Z" fill="#F59A84"/>
+<g clip-path="url(#dino_sticker04-pteranodon-c1)">
+<path d="M0 112 L100 112 L100 200 L0 200 Z" fill="#E07F69"/>
+</g>
+<path d="M94 98 L10 76 C24 106 48 126 94 126 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 98 L190 76 C176 106 152 126 106 126 Z" fill="#F59A84"/>
+<g clip-path="url(#dino_sticker04-pteranodon-c2)">
+<path d="M100 112 L200 112 L200 200 L100 200 Z" fill="#E07F69"/>
+</g>
+<path d="M106 98 L190 76 C176 106 152 126 106 126 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94 100 L40 92 M106 100 L160 92" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+<path d="M86 96 C86 82 114 82 114 96 L110 138 C108 150 92 150 90 138 Z" fill="#E5634F"/>
+<g clip-path="url(#dino_sticker04-pteranodon-c3)">
+<path d="M100 80 L200 80 L200 200 L100 200 Z" fill="#C74C3A"/>
+</g>
+<path d="M86 96 C86 82 114 82 114 96 L110 138 C108 150 92 150 90 138 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 148 L88 160 M108 148 L112 160" fill="none" stroke="#3B2D4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98 50 L120 14 L110 54 Z" fill="#E5634F" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 68 C78 46 122 46 122 68 C122 86 110 94 100 94 C90 94 78 86 78 68 Z" fill="#E5634F"/>
+<g clip-path="url(#dino_sticker04-pteranodon-c4)">
+<path d="M104 40 L200 40 L200 100 L104 100 Z" fill="#C74C3A"/>
+</g>
+<path d="M78 68 C78 46 122 46 122 68 C122 86 110 94 100 94 C90 94 78 86 78 68 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M93 86 L100 112 L107 86 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="91" cy="66" rx="6" ry="7.199999999999999" fill="#3B2D4F"/>
+<ellipse cx="93.1" cy="63.3" rx="2.2800000000000002" ry="2.2800000000000002" fill="#FFFFFF"/>
+<ellipse cx="109" cy="66" rx="6" ry="7.199999999999999" fill="#3B2D4F"/>
+<ellipse cx="111.1" cy="63.3" rx="2.2800000000000002" ry="2.2800000000000002" fill="#FFFFFF"/>
+<ellipse cx="84" cy="80" rx="5" ry="3.5" fill="#FF8FA3" opacity="0.55"/>
+<ellipse cx="116" cy="80" rx="5" ry="3.5" fill="#FF8FA3" opacity="0.55"/>
+</g>
+</svg>

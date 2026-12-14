@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs></defs>
+<ellipse cx="100" cy="184" rx="76" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M24 116 L45.0 95.0 L105.0 95.0 L84 116 Z" fill="#FF8A80" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 116 L105.0 95.0 L105.0 155.0 L84 176 Z" fill="#C33A2F" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 116 L80 116 Q84 116 84 120 L84 172 Q84 176 80 176 L28 176 Q24 176 24 172 L24 120 Q24 116 28 116 Z" fill="#E5483B" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54.0 128.0 Q59.4 140.6 72.0 146.0 Q59.4 151.4 54.0 164.0 Q48.6 151.4 36.0 146.0 Q48.6 140.6 54.0 128.0 Z" fill="#FFFFFF"/>
+<path d="M96 116 L117.0 95.0 L177.0 95.0 L156 116 Z" fill="#8CC8F2" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 116 L177.0 95.0 L177.0 155.0 L156 176 Z" fill="#3B86C8" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 116 L152 116 Q156 116 156 120 L156 172 Q156 176 152 176 L100 176 Q96 176 96 172 L96 120 Q96 116 100 116 Z" fill="#4FA3E0" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="126.0" cy="146.0" rx="12.0" ry="12.0" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="3"/>
+<path d="M60 50 L81.0 29.0 L141.0 29.0 L120 50 Z" fill="#FFE08A" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 50 L141.0 29.0 L141.0 89.0 L120 110 Z" fill="#E8A92A" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64 50 L116 50 Q120 50 120 54 L120 106 Q120 110 116 110 L64 110 Q60 110 60 106 L60 54 Q60 50 64 50 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90.0 93.2 C63.6 77.36 76.8 58.879999999999995 90.0 72.08 C103.2 58.879999999999995 116.4 77.36 90.0 93.2 Z" fill="#FFFFFF" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

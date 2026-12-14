@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="woodpecker-c1"><path d="M140 18 L182 18 C186 18 188 22 188 26 L188 180 C188 184 186 186 182 186 L142 186 C138 186 136 184 136 180 L136 26 C136 22 138 18 140 18 Z"/></clipPath><clipPath id="woodpecker-c2"><path d="M132 160 C110 172 86 160 82 128 C78 98 90 72 110 64 C128 58 142 72 142 92 L142 150 Z"/></clipPath><clipPath id="woodpecker-c3"><path d="M80 58 C80 42 92 32 106 32 C122 32 132 44 132 58 C132 74 120 84 106 84 C92 84 80 74 80 58 Z"/></clipPath></defs>
+<path d="M140 18 L182 18 C186 18 188 22 188 26 L188 180 C188 184 186 186 182 186 L142 186 C138 186 136 184 136 180 L136 26 C136 22 138 18 140 18 Z" fill="#9A6A4A"/>
+<g clip-path="url(#woodpecker-c1)">
+<path d="M168 0 L200 0 L200 200 L168 200 Z" fill="#7E5438"/>
+</g>
+<path d="M140 18 L182 18 C186 18 188 22 188 26 L188 180 C188 184 186 186 182 186 L142 186 C138 186 136 184 136 180 L136 26 C136 22 138 18 140 18 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 30 L150 60 M172 80 L172 116 M152 132 L152 170" fill="none" stroke="#7E5438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 150 L146 188 L118 166 Z" fill="#34405E" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 160 C110 172 86 160 82 128 C78 98 90 72 110 64 C128 58 142 72 142 92 L142 150 Z" fill="#34405E"/>
+<g clip-path="url(#woodpecker-c2)">
+<path d="M130 40 L200 40 L200 200 L120 200 Z" fill="#273150"/>
+<path d="M84 90 C80 112 86 140 102 160 C108 140 110 110 104 84 Z" fill="#FFFFFF"/>
+</g>
+<path d="M132 160 C110 172 86 160 82 128 C78 98 90 72 110 64 C128 58 142 72 142 92 L142 150 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 94 C130 98 138 122 134 150 C120 146 110 126 112 94 Z" fill="#273150" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 110 L126 112 M120 124 L128 126 M122 138 L130 140" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M84 54 L40 62 L84 70 Z" fill="#B9B2A4" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 58 C80 42 92 32 106 32 C122 32 132 44 132 58 C132 74 120 84 106 84 C92 84 80 74 80 58 Z" fill="#34405E"/>
+<g clip-path="url(#woodpecker-c3)">
+<path d="M60 58 C80 64 96 70 112 84 L60 90 Z" fill="#FFFFFF"/>
+<path d="M82 50 C84 34 104 26 124 36 C126 42 120 46 112 46 C100 46 90 48 82 54 Z" fill="#E2453C"/>
+<path d="M124 36 C132 42 134 52 132 60 C126 56 122 48 124 36 Z" fill="#E2453C"/>
+</g>
+<path d="M80 58 C80 42 92 32 106 32 C122 32 132 44 132 58 C132 74 120 84 106 84 C92 84 80 74 80 58 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="100" cy="56" rx="5.5" ry="6.6" fill="#3B2D4F"/>
+<ellipse cx="101.925" cy="53.525" rx="2.09" ry="2.09" fill="#FFFFFF"/>
+<path d="M132 150 L142 152 L138 158 Z" fill="#F29A3A" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

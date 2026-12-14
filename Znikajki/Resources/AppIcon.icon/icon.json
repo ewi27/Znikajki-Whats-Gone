@@ -1,0 +1,37 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.61176,0.50980,0.89412,1.00000",
+      "srgb:0.41569,0.30196,0.71373,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "cloud.svg",
+          "name": "cloud"
+        }
+      ]
+    },
+    {
+      "layers": [
+        {
+          "image-name": "fox.svg",
+          "name": "fox"
+        }
+      ]
+    },
+    {
+      "layers": [
+        {
+          "image-name": "sparkles.svg",
+          "name": "sparkles"
+        }
+      ]
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

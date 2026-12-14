@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="parasaurolophus-c1"><path d="M50 132 C50 108 76 96 104 96 C130 96 148 108 150 126 C152 146 130 158 104 158 C76 158 50 150 50 132 Z"/></clipPath><clipPath id="parasaurolophus-c2"><path d="M126 110 C134 98 142 90 150 82 L168 94 C160 102 152 112 148 124 Z"/></clipPath><clipPath id="parasaurolophus-c3"><path d="M140 78 C140 64 154 58 168 60 C180 62 186 70 184 80 C182 90 172 94 160 94 C150 94 140 88 140 78 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M120 146 L136 146 L136 174 Q136 182 128 182 Q120 182 120 174 Z" fill="#E8A92A" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 118 C42 112 22 116 6 130 C26 132 46 136 64 142 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 132 C50 108 76 96 104 96 C130 96 148 108 150 126 C152 146 130 158 104 158 C76 158 50 150 50 132 Z" fill="#FFC845"/>
+<g clip-path="url(#parasaurolophus-c1)">
+<path d="M0 140 L200 140 L200 200 L0 200 Z" fill="#E8A92A"/>
+</g>
+<path d="M50 132 C50 108 76 96 104 96 C130 96 148 108 150 126 C152 146 130 158 104 158 C76 158 50 150 50 132 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 100 L78 116" fill="none" stroke="#F28C38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<path d="M92 100 L98 116" fill="none" stroke="#F28C38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<path d="M112 100 L118 116" fill="none" stroke="#F28C38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<path d="M71 146 L97 146 L97 169 Q97 182 84 182 Q71 182 71 169 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 148 L148 148 L148 174 Q148 182 140 182 Q132 182 132 174 Z" fill="#FFC845" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 110 C134 98 142 90 150 82 L168 94 C160 102 152 112 148 124 Z" fill="#FFC845"/>
+<g clip-path="url(#parasaurolophus-c2)">
+<path d="M156 70 L200 70 L200 140 L150 140 Z" fill="#E8A92A"/>
+</g>
+<path d="M126 110 C134 98 142 90 150 82 L168 94 C160 102 152 112 148 124 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 66 C140 52 116 44 90 48" fill="none" stroke="#3B2D4F" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M156 66 C140 52 116 44 90 48" fill="none" stroke="#F28C38" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 78 C140 64 154 58 168 60 C180 62 186 70 184 80 C182 90 172 94 160 94 C150 94 140 88 140 78 Z" fill="#FFC845"/>
+<g clip-path="url(#parasaurolophus-c3)">
+<path d="M140 86 L200 86 L200 120 L140 120 Z" fill="#E8A92A"/>
+</g>
+<path d="M140 78 C140 64 154 58 168 60 C180 62 186 70 184 80 C182 90 172 94 160 94 C150 94 140 88 140 78 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178 72 C190 70 198 74 198 80 C198 87 190 90 180 88 Z" fill="#FFE9A8" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="162" cy="74" rx="5.5" ry="6.6" fill="#3B2D4F"/>
+<ellipse cx="163.925" cy="71.525" rx="2.09" ry="2.09" fill="#FFFFFF"/>
+<ellipse cx="170" cy="86" rx="4.5" ry="3.15" fill="#FF8FA3" opacity="0.55"/>
+</svg>

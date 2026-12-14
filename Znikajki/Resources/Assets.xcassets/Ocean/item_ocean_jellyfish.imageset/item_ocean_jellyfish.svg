@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="jellyfish-c1"><path d="M44 100 C44 56 70 30 100 30 C130 30 156 56 156 100 C144 94 132 106 120 98 C110 108 90 108 80 98 C68 106 56 94 44 100 Z"/></clipPath></defs>
+<ellipse cx="100" cy="188" rx="40" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M62 98 C56 118 68 134 56 150 C50 162 62 172 68 180" fill="none" stroke="#3B2D4F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 98 C56 118 68 134 56 150 C50 162 62 172 68 180" fill="none" stroke="#F59AC0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 98 C88 118 76 134 88 150 C94 162 82 172 76 180" fill="none" stroke="#3B2D4F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 98 C88 118 76 134 88 150 C94 162 82 172 76 180" fill="none" stroke="#F59AC0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 98 C94 118 106 134 94 150 C88 162 100 172 106 180" fill="none" stroke="#3B2D4F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 98 C94 118 106 134 94 150 C88 162 100 172 106 180" fill="none" stroke="#F59AC0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 98 C124 118 112 134 124 150 C130 162 118 172 112 180" fill="none" stroke="#3B2D4F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 98 C124 118 112 134 124 150 C130 162 118 172 112 180" fill="none" stroke="#F59AC0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138 98 C132 118 144 134 132 150 C126 162 138 172 144 180" fill="none" stroke="#3B2D4F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138 98 C132 118 144 134 132 150 C126 162 138 172 144 180" fill="none" stroke="#F59AC0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 100 C44 56 70 30 100 30 C130 30 156 56 156 100 C144 94 132 106 120 98 C110 108 90 108 80 98 C68 106 56 94 44 100 Z" fill="#F59AC0"/>
+<g clip-path="url(#jellyfish-c1)">
+<path d="M126 20 C170 40 170 100 140 110 L200 110 L200 0 Z" fill="#E07AA4"/>
+</g>
+<path d="M44 100 C44 56 70 30 100 30 C130 30 156 56 156 100 C144 94 132 106 120 98 C110 108 90 108 80 98 C68 106 56 94 44 100 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="72" cy="54" rx="9" ry="6" fill="#FFFFFF" opacity="0.5"/>
+<ellipse cx="86" cy="70" rx="6.5" ry="7.8" fill="#3B2D4F"/>
+<ellipse cx="88.275" cy="67.075" rx="2.47" ry="2.47" fill="#FFFFFF"/>
+<ellipse cx="114" cy="70" rx="6.5" ry="7.8" fill="#3B2D4F"/>
+<ellipse cx="116.275" cy="67.075" rx="2.47" ry="2.47" fill="#FFFFFF"/>
+<ellipse cx="80" cy="80" rx="5.5" ry="3.8499999999999996" fill="#FF8FA3" opacity="0.55"/>
+<ellipse cx="120" cy="80" rx="5.5" ry="3.8499999999999996" fill="#FF8FA3" opacity="0.55"/>
+<path d="M93.0 86 C97.0 91 103.0 91 107.0 86" fill="none" stroke="#3B2D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

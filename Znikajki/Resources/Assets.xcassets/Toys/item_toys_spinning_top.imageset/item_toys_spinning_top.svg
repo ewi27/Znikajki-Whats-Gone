@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="spinning_top-c1"><path d="M100 180 L36 104 C30 84 60 60 100 60 C140 60 170 84 164 104 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="46" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 22 L100 54" fill="none" stroke="#3B2D4F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 22 L100 54" fill="none" stroke="#D9A066" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 180 L36 104 C30 84 60 60 100 60 C140 60 170 84 164 104 Z" fill="#8B6FD6"/>
+<g clip-path="url(#spinning_top-c1)">
+<path d="M110 50 L200 50 L200 200 L104 200 Z" fill="#7258BE"/>
+<path d="M30 86 C60 72 140 72 170 86 L170 98 C140 84 60 84 30 98 Z" fill="#FFC845"/>
+<path d="M40 110 C70 100 130 100 160 110 L150 124 C126 116 74 116 50 124 Z" fill="#5EC4CF"/>
+</g>
+<path d="M100 180 L36 104 C30 84 60 60 100 60 C140 60 170 84 164 104 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="100" cy="62" rx="40" ry="8" fill="#B9A2E6" opacity="0.8"/>
+<path d="M24 150 C39.2 142 54.400000000000006 142 62.0 150" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M176 150 C160.8 142 145.6 142 138.0 150" fill="none" stroke="#3B2D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="ankylosaurus-c1"><path d="M26 152 C26 114 60 96 100 96 C140 96 170 114 172 152 Z"/></clipPath><clipPath id="ankylosaurus-c2"><path d="M158 130 C162 114 180 112 188 122 C196 132 192 148 176 150 C164 150 156 142 158 130 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="62" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M36 140 L14 128" fill="none" stroke="#3B2D4F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 140 L14 128" fill="none" stroke="#C9925A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="14" cy="126" rx="13" ry="11" fill="#8A5C30" stroke="#3B2D4F" stroke-width="4.5"/>
+<path d="M42 146 L62 146 L62 172 Q62 182 52 182 Q42 182 42 172 Z" fill="#A9763F" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M128 146 L148 146 L148 172 Q148 182 138 182 Q128 182 128 172 Z" fill="#A9763F" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M26 152 C26 114 60 96 100 96 C140 96 170 114 172 152 Z" fill="#C9925A"/>
+<g clip-path="url(#ankylosaurus-c1)">
+<path d="M0 134 L200 134 L200 200 L0 200 Z" fill="#A9763F"/>
+</g>
+<path d="M26 152 C26 114 60 96 100 96 C140 96 170 114 172 152 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M53 117 L60 104 L67 117 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77 109 L84 96 L91 109 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 107 L110 94 L117 107 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 113 L136 100 L143 113 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M41 137 L48 124 L55 137 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67 129 L74 116 L81 129 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M93 125 L100 112 L107 125 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M119 127 L126 114 L133 127 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143 135 L150 122 L157 135 Z" fill="#8A5C30" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 152 L34 162 L40 152 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 152 L60 162 L66 152 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82 152 L88 162 L94 152 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 152 L116 162 L122 152 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138 152 L144 162 L150 152 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160 152 L166 162 L172 152 Z" fill="#FFF4E6" stroke="#3B2D4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 152 L82 152 L82 172 Q82 182 72 182 Q62 182 62 172 Z" fill="#C9925A" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 152 L130 152 L130 172 Q130 182 120 182 Q110 182 110 172 Z" fill="#C9925A" stroke="#3B2D4F" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 130 C162 114 180 112 188 122 C196 132 192 148 176 150 C164 150 156 142 158 130 Z" fill="#C9925A"/>
+<g clip-path="url(#ankylosaurus-c2)">
+<path d="M156 140 L200 140 L200 200 L156 200 Z" fill="#A9763F"/>
+</g>
+<path d="M158 130 C162 114 180 112 188 122 C196 132 192 148 176 150 C164 150 156 142 158 130 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="176" cy="128" rx="5" ry="6.0" fill="#3B2D4F"/>
+<ellipse cx="177.75" cy="125.75" rx="1.9" ry="1.9" fill="#FFFFFF"/>
+<ellipse cx="184" cy="140" rx="4.5" ry="3.15" fill="#FF8FA3" opacity="0.55"/>
+</svg>

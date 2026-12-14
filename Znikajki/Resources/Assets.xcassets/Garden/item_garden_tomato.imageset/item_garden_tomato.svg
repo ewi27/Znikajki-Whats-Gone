@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="tomato-c1"><path d="M100 72 C140 66 178 88 178 124 C178 158 142 176 100 176 C58 176 22 158 22 124 C22 88 60 66 100 72 Z"/></clipPath></defs>
+<ellipse cx="100" cy="184" rx="72" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M100 72 C140 66 178 88 178 124 C178 158 142 176 100 176 C58 176 22 158 22 124 C22 88 60 66 100 72 Z" fill="#EF4A2F"/>
+<g clip-path="url(#tomato-c1)">
+<path d="M126 50 C200 90 190 170 120 186 L200 200 L200 0 Z" fill="#CC3A22"/>
+</g>
+<path d="M100 72 C140 66 178 88 178 124 C178 158 142 176 100 176 C58 176 22 158 22 124 C22 88 60 66 100 72 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 76 C70 100 70 140 80 170 M124 76 C130 100 130 140 120 170" fill="none" stroke="#CC3A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<path d="M100 76 L80 58 L96 66 L100 46 L104 66 L120 58 L108 78 L134 76 L110 88 L100 98 L90 88 L66 76 Z" fill="#6FC17D" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 62 L102 44" fill="none" stroke="#3B2D4F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 62 L102 44" fill="none" stroke="#8A5A3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="60" cy="108" rx="8" ry="12" fill="#FFFFFF" opacity="0.55"/>
+</svg>

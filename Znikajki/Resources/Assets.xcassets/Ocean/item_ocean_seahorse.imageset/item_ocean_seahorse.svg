@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="seahorse-c1"><path d="M90 46 C108 30 136 40 138 60 L174 60 C182 62 182 78 174 80 L136 82 C146 100 142 124 126 140 C114 150 98 150 90 140 C80 126 92 108 86 92 C80 76 76 60 90 46 Z"/></clipPath></defs>
+<ellipse cx="100" cy="188" rx="40" ry="8" fill="#3B2D4F" opacity="0.12"/>
+<path d="M84 96 C64 90 58 114 80 120 Z" fill="#FFD9B8" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104 142 C94 162 98 184 118 182 C132 180 132 164 120 162 C112 162 110 170 116 172" fill="none" stroke="#3B2D4F" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104 142 C94 162 98 184 118 182 C132 180 132 164 120 162 C112 162 110 170 116 172" fill="none" stroke="#FF9F6B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 46 C108 30 136 40 138 60 L174 60 C182 62 182 78 174 80 L136 82 C146 100 142 124 126 140 C114 150 98 150 90 140 C80 126 92 108 86 92 C80 76 76 60 90 46 Z" fill="#FF9F6B"/>
+<g clip-path="url(#seahorse-c1)">
+<path d="M120 84 L200 84 L200 200 L110 200 Z" fill="#E8834F"/>
+<path d="M118 92 C126 108 124 128 112 140 L130 150 L144 100 Z" fill="#FFD9B8"/>
+</g>
+<path d="M90 46 C108 30 136 40 138 60 L174 60 C182 62 182 78 174 80 L136 82 C146 100 142 124 126 140 C114 150 98 150 90 140 C80 126 92 108 86 92 C80 76 76 60 90 46 Z" fill="none" stroke="#3B2D4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116.0 100 L128.0 102" fill="none" stroke="#E8834F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118.4 112 L129.2 114" fill="none" stroke="#E8834F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.8 124 L130.4 126" fill="none" stroke="#E8834F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 44 L86 28 L100 38 L102 22 L110 36" fill="none" stroke="#3B2D4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="114" cy="58" rx="6.5" ry="7.8" fill="#3B2D4F"/>
+<ellipse cx="116.275" cy="55.075" rx="2.47" ry="2.47" fill="#FFFFFF"/>
+<ellipse cx="124" cy="72" rx="5" ry="3.5" fill="#FF8FA3" opacity="0.55"/>
+</svg>

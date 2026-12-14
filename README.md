@@ -94,7 +94,7 @@ Każdy etap kończył się moją decyzją. Specyfikację i projekt zatwierdzała
 
 ## Uwagi do tej kopii
 
-- Dokumenty projektowe, notatki z pracy i pełne dokumenty prawne nie są częścią tego repozytorium. W aplikacji zastępują je krótkie notki.
+- Dokumenty projektowe, notatki z pracy i pełne dokumenty prawne nie są częścią tego repozytorium. W aplikacji zastępują je przykładowe teksty.
 - Projekt nie ma skonfigurowanego podpisywania, więc uruchamia się w symulatorze.
 
 ## Prawa

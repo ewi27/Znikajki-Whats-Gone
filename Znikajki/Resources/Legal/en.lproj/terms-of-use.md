@@ -1,5 +1,18 @@
 # Terms of Use: What's Gone?
 
-## About this copy
+**Sample text.** This is a demo version of the document, prepared for the public repository. It is not the app's actual terms of use.
 
-The full text of this document ships with the App Store version of the app. It is not part of this public portfolio repository.
+## 1. Sample section
+
+This is where the document says what the game is and who provides it.
+
+## 2. Using the game
+
+Sample rules:
+- the game is free;
+- the game works without an internet connection;
+- a parent decides when the child plays.
+
+## 3. Changes to these terms
+
+A sample paragraph about how users learn about changes.

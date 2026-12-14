@@ -1,5 +1,18 @@
 # Privacy Policy: What's Gone?
 
-## About this copy
+**Sample text.** This is a demo version of the document, prepared for the public repository. It is not the app's actual privacy policy.
 
-The full text of this document ships with the App Store version of the app. It is not part of this public portfolio repository.
+## 1. Sample section
+
+This is where the document says who is responsible for the data and how to contact them.
+
+## 2. Data on the device
+
+A sample description of the data the game stores locally:
+- progress in lands and levels;
+- collected stickers;
+- the sound setting.
+
+## 3. Contact
+
+A sample paragraph about contact details and the user's rights.

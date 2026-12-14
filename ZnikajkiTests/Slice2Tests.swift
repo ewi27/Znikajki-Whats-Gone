@@ -128,9 +128,9 @@ import Testing
         let polish = try #require(document.markdown(localization: "pl"))
         let english = try #require(document.markdown(localization: "en"))
         #expect(polish != english)
-        // The public portfolio copy ships short notes instead of the full documents.
-        #expect(polish.contains("## O tej kopii"))
-        #expect(english.contains("## About this copy"))
+        // The public portfolio copy ships sample texts instead of the real documents.
+        #expect(polish.contains("**Przykładowy tekst.**"))
+        #expect(english.contains("**Sample text.**"))
     }
 
     @Test func parserReadsTheSupportedSubset() {

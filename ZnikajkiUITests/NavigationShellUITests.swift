@@ -267,7 +267,7 @@ nonisolated final class NavigationShellUITests: XCTestCase {
         let app = launchApp()
         perform({ self.tapWhenReady(app.buttons["open.settings"]) }, expecting: "S-11", in: app)
         perform({ self.tapWhenReady(app.buttons["open.about"]) }, expecting: "S-13", in: app)
-        for (document, heading) in [("privacy-policy", "About this copy"), ("terms-of-use", "About this copy")] {
+        for (document, heading) in [("privacy-policy", "1. Sample section"), ("terms-of-use", "1. Sample section")] {
             perform({ self.tapWhenReady(app.buttons["open.document.\(document)"]) }, expecting: "S-15", in: app)
             XCTAssertTrue(app.staticTexts[heading].waitForExistence(timeout: 5))
             perform({ self.tapWhenReady(app.buttons["button.back"].firstMatch) }, expecting: "S-13", in: app)

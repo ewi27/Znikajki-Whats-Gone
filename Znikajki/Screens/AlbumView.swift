@@ -25,7 +25,10 @@ struct AlbumView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: Spacing.l) {
                         if earned == total {
+                            // One line, scaled down if needed, so the closing star never wraps alone.
                             ToastView(text: "★ You've collected every sticker! ★", kind: .success)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.5)
                                 .frame(maxWidth: .infinity)
                         }
                         ForEach(Catalog.lands) { land in

@@ -26,7 +26,7 @@ Gra pamięciowa na iPhone'a i iPada dla dzieci w wieku 4–7 lat. Dziecko zapami
 
 - **Swift 6 i SwiftUI**, minimalnie iOS 18.0. Tryb języka Swift 6, Approachable Concurrency, domyślna izolacja `MainActor`.
 - **MVVM** dopasowane do skali aplikacji: logika gry w `GameViewModel` jako maszyna stanów, widoki bez logiki biznesowej.
-- **Zapis postępu** w pliku JSON przez `ProgressStore` (actor): zapis atomowy, kopia zapasowa i odłożenie na bok uszkodzonego pliku, żeby dziecko nie straciło naklejek.
+- **Zapis postępu** w pliku JSON przez `ProgressStore` (actor). Plik zapisuje się w całości albo wcale, ma kopię zapasową, a gdy się uszkodzi, gra wczytuje kopię, więc dziecko nie traci naklejek.
 - **Katalog treści w Swifcie** (`Domain/Catalog.swift`) ze stałymi identyfikatorami, żeby aktualizacje nie psuły zapisanego postępu.
 - **Ilustracje** jako wektorowe pliki SVG w jednym stylu, generowane skryptami. Dźwięki są syntetyzowane, bez gotowych bibliotek dźwięków.
 - **Własny layout** (`CenteredRowsLayout`), dzięki któremu obrazki płynnie zmieniają miejsca, gdy plansza zmienia liczbę kolumn.

@@ -2,8 +2,6 @@
 
 Gra pamięciowa na iPhone'a i iPada dla dzieci w wieku 4–7 lat. Dziecko zapamiętuje zestaw obrazków, jeden z nich znika, a zadaniem jest wskazać, którego brakuje. Za każdy ukończony poziom dostaje naklejkę do albumu.
 
-Angielska nazwa: **What's Gone?**. Aplikacja czeka na publikację w App Store. To repozytorium jest publiczną kopią projektu na potrzeby portfolio.
-
 <p>
   <img src="screenshots/01-home.jpg" width="200" alt="Ekran główny">
   <img src="screenshots/02-lands.jpg" width="200" alt="Wybór krainy">
@@ -94,9 +92,11 @@ Każdy etap kończył się moją decyzją. Specyfikację i projekt zatwierdzała
 
 ## Uwagi do tej kopii
 
+- Angielska nazwa aplikacji: **What's Gone?**.
+- To repozytorium jest kopią projektu przygotowaną na potrzeby portfolio.
 - Dokumenty projektowe, notatki z pracy i pełne dokumenty prawne nie są częścią tego repozytorium. W aplikacji zastępują je przykładowe teksty.
 - Projekt nie ma skonfigurowanego podpisywania, więc uruchamia się w symulatorze.
 
 ## Prawa
 
-© 2026 Ewelina Danowska. Wszelkie prawa zastrzeżone. Kod i grafiki są udostępnione do wglądu, bez licencji na ponowne użycie.
+© 2026 Ewelina Danowska. Wszelkie prawa zastrzeżone.

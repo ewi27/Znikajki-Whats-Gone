@@ -13,6 +13,10 @@ Gra pamięciowa na iPhone'a i iPada dla dzieci w wieku 4–7 lat. Dziecko zapami
   <img src="screenshots/06-album.jpg" width="200" alt="Album z naklejkami">
 </p>
 
+
+https://github.com/user-attachments/assets/fee900cc-7f66-46ab-98ad-bfc6ba82d667
+
+
 ## Co jest w grze
 
 - 6 krain (Leśna Polana, Kolorowe Miasto, Wyspa Dinozaurów, Morska Głębia, Owocowy Ogród, Kraina Zabawek), w każdej 7 poziomów: razem 42 poziomy, 72 ilustracje i 42 naklejki.

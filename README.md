@@ -2,6 +2,8 @@
 
 Gra pamięciowa na iPhone'a i iPada dla dzieci w wieku 4–7 lat. Dziecko zapamiętuje zestaw obrazków, jeden z nich znika, a zadaniem jest wskazać, którego brakuje. Za każdy ukończony poziom dostaje naklejkę do albumu.
 
+https://github.com/user-attachments/assets/fee900cc-7f66-46ab-98ad-bfc6ba82d667
+
 <p>
   <img src="screenshots/01-home.jpg" width="200" alt="Ekran główny">
   <img src="screenshots/02-lands.jpg" width="200" alt="Wybór krainy">
@@ -12,10 +14,6 @@ Gra pamięciowa na iPhone'a i iPada dla dzieci w wieku 4–7 lat. Dziecko zapami
   <img src="screenshots/05-reward.jpg" width="200" alt="Nagroda: nowa naklejka">
   <img src="screenshots/06-album.jpg" width="200" alt="Album z naklejkami">
 </p>
-
-
-https://github.com/user-attachments/assets/fee900cc-7f66-46ab-98ad-bfc6ba82d667
-
 
 ## Co jest w grze
 

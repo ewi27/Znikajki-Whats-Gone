@@ -24,6 +24,24 @@ https://github.com/user-attachments/assets/fee900cc-7f66-46ab-98ad-bfc6ba82d667
 - Język polski i angielski, iPhone (pion) i iPad (wszystkie orientacje), VoiceOver, Dynamic Type i Reduce Motion.
 - Działa w pełni offline. Brak kont, reklam, zakupów, analityki i zewnętrznych bibliotek. Postęp zostaje na urządzeniu.
 
+## Jak powstawała aplikacja
+
+Aplikację zbudowałam we współpracy z asystentem AI **Claude Code** (Anthropic). Ja odpowiadałam za pomysł, decyzje produktowe, akceptację każdego etapu i testy na urządzeniu. Claude pisał kod, testy, ilustracje i dokumentację według moich decyzji.
+
+Pracowałam według stałego procesu, opisanego w **skillach**, czyli zestawach instrukcji dla Claude, każdy na inny etap:
+
+1. **ios-spec**: specyfikacja produktu (zakres MVP, funkcje, kryteria akceptacji).
+2. **ios-design**: projekt UX/UI, makiety, styl ilustracji, ikona i system wizualny.
+3. **ios-scaffold**: szkielet techniczny (projekt XcodeGen, modele, zapis danych, nawigacja, fundamenty testów).
+4. **ios-feature**: implementacja funkcji w małych krokach, każda z testami.
+5. **ios-qa**: kontrola jakości, testy regresji i przegląd na różnych urządzeniach.
+6. **ios-standards**: wspólne zasady techniczne dla Swifta i iOS (współbieżność, architektura, testy).
+7. **ios-appstore**: przygotowanie do App Store (opisy, zrzuty ekranu, odpowiedzi o prywatności, dokumenty prawne).
+
+Do niezależnego przeglądu kodu służył jeden **subagent**, **qa-reviewer**. Ma tylko prawo do odczytu: sprawdza kod, wymagania i wyniki testów, a następnie zwraca listę uwag. Niczego sam nie zmienia, więc każda poprawka przechodziła przez główną sesję i moją akceptację.
+
+Każdy etap kończył się moją decyzją. Specyfikację i projekt zatwierdzałam przed rozpoczęciem kodowania, a ilustracje każdej krainy osobno. Błędy znalezione na telefonie, np. znikający postęp czy prześwitujące animacje pod zasłoną planszy, zgłaszałam z nagraniami, a poprawki sprawdzałam ponownie.
+
 ## Technologie i architektura
 
 - **Swift 6 i SwiftUI**, minimalnie iOS 18.0. Tryb języka Swift 6, Approachable Concurrency, domyślna izolacja `MainActor`.
@@ -73,24 +91,6 @@ Testy z terminala:
 xcodebuild -project Znikajki.xcodeproj -scheme Znikajki \
   -destination 'platform=iOS Simulator,name=iPhone 17' test
 ```
-
-## Jak powstawała aplikacja
-
-Aplikację zbudowałam we współpracy z asystentem AI **Claude Code** (Anthropic). Ja odpowiadałam za pomysł, decyzje produktowe, akceptację każdego etapu i testy na urządzeniu. Claude pisał kod, testy, ilustracje i dokumentację według moich decyzji.
-
-Pracowałam według stałego procesu, opisanego w **skillach**, czyli zestawach instrukcji dla Claude, każdy na inny etap:
-
-1. **ios-spec**: specyfikacja produktu (zakres MVP, funkcje, kryteria akceptacji).
-2. **ios-design**: projekt UX/UI, makiety, styl ilustracji, ikona i system wizualny.
-3. **ios-scaffold**: szkielet techniczny (projekt XcodeGen, modele, zapis danych, nawigacja, fundamenty testów).
-4. **ios-feature**: implementacja funkcji w małych krokach, każda z testami.
-5. **ios-qa**: kontrola jakości, testy regresji i przegląd na różnych urządzeniach.
-6. **ios-standards**: wspólne zasady techniczne dla Swifta i iOS (współbieżność, architektura, testy).
-7. **ios-appstore**: przygotowanie do App Store (opisy, zrzuty ekranu, odpowiedzi o prywatności, dokumenty prawne).
-
-Do niezależnego przeglądu kodu służył jeden **subagent**, **qa-reviewer**. Ma tylko prawo do odczytu: sprawdza kod, wymagania i wyniki testów, a następnie zwraca listę uwag. Niczego sam nie zmienia, więc każda poprawka przechodziła przez główną sesję i moją akceptację.
-
-Każdy etap kończył się moją decyzją. Specyfikację i projekt zatwierdzałam przed rozpoczęciem kodowania, a ilustracje każdej krainy osobno. Błędy znalezione na telefonie, np. znikający postęp czy prześwitujące animacje pod zasłoną planszy, zgłaszałam z nagraniami, a poprawki sprawdzałam ponownie.
 
 ## Uwagi do tej kopii
 
